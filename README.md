@@ -131,6 +131,8 @@ SQL Server and PostgreSQL are not available as `--source` yet; see the [Roadmap]
 
 ## MCP Client Configuration
 
+Replace `/absolute/path/to/schema-compass` with the absolute path of your checkout. These examples use the bundled [`examples/sample_schema.json`](examples/sample_schema.json).
+
 ### 1. Claude Code CLI
 Add Schema-Compass to Claude Code with a single command:
 
@@ -147,13 +149,13 @@ claude mcp add schema-compass -- uv --directory /absolute/path/to/schema-compass
       "command": "uv",
       "args": [
         "--directory",
-        "D:\\dev\\PSN-Q\\schema-compass",
+        "/absolute/path/to/schema-compass",
         "run",
         "schema-compass",
         "--source",
         "json",
         "--path",
-        "D:\\dev\\PSN-Q\\schema-compass\\chinook_schema.json"
+        "/absolute/path/to/schema-compass/examples/sample_schema.json"
       ]
     }
   }
@@ -169,13 +171,13 @@ claude mcp add schema-compass -- uv --directory /absolute/path/to/schema-compass
       "command": "uv",
       "args": [
         "--directory",
-        "D:\\dev\\PSN-Q\\schema-compass",
+        "/absolute/path/to/schema-compass",
         "run",
         "schema-compass",
         "--source",
         "json",
         "--path",
-        "D:\\dev\\PSN-Q\\schema-compass\\chinook_schema.json"
+        "/absolute/path/to/schema-compass/examples/sample_schema.json"
       ]
     }
   }
@@ -191,13 +193,13 @@ claude mcp add schema-compass -- uv --directory /absolute/path/to/schema-compass
       "command": "uv",
       "args": [
         "--directory",
-        "D:\\dev\\PSN-Q\\schema-compass",
+        "/absolute/path/to/schema-compass",
         "run",
         "schema-compass",
         "--source",
         "json",
         "--path",
-        "D:\\dev\\PSN-Q\\schema-compass\\chinook_schema.json"
+        "/absolute/path/to/schema-compass/examples/sample_schema.json"
       ]
     }
   }
